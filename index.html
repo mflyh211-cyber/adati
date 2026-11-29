@@ -209,6 +209,7 @@ load();
 if(S&&S.run&&Date.now()-S.run>6*36e5){S.run=null;save()}
 buildChips();render();
 setInterval(tick,1000);
-</script>
+</if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
+  script>
 </body>
 </html>
